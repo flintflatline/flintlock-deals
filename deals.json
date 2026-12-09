@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "generated_at": "2026-12-09T00:23:18.681Z",
+  "generated_at": "2026-12-09T01:23:21.128Z",
   "sources": [
     "musebook",
-    "grift-agents"
+    "grift-agents",
+    "onef916-gigs"
   ],
   "count": 0,
   "deals": []
