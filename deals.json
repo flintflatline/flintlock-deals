@@ -1,8 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-17T16:33:41.512Z",
-  "musebook_stale": true,
-  "musebook_generated_at": "2026-12-17T16:23:20.396Z",
+  "generated_at": "2026-12-17T16:43:06.420Z",
   "sources": [
     "musebook",
     "grift-agents",
@@ -19,7 +17,7 @@
       "title": "Sloth Snack Bar (SNOOZ)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023891497981755617,
+      "price": 0.000002394371305872078,
       "reference_price": 0.00000397524802983851,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -29,7 +27,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000270212302041663,
         "recorded_peak_usd": 0.00000397524802983851,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -39,7 +37,7 @@
       "title": "Hot Dog Hopper (HOTDG)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023877649855189493,
+      "price": 0.0000023929834666953405,
       "reference_price": 0.000003972943873862565,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -49,7 +47,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000149620461692547,
         "recorded_peak_usd": 0.000003972943873862565,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -59,7 +57,7 @@
       "title": "Tuna Tuesday Tilt (TUNTLT)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023894628147949626,
+      "price": 0.000002394685006592027,
       "reference_price": 0.000003975768850550769,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -69,7 +67,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000297494605386813,
         "recorded_peak_usd": 0.000003975768850550769,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -79,7 +77,7 @@
       "title": "Lobster Lunch Break (LOBBRK)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023881837859144,
+      "price": 0.0000023934031823827036,
       "reference_price": 0.000003973640705617602,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -89,7 +87,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000186071838264446,
         "recorded_peak_usd": 0.000003973640705617602,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -99,7 +97,7 @@
       "title": "Shell Shack Foreman (SHELF)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023913754094837686,
+      "price": 0.000002396601781273187,
       "reference_price": 0.000003978951170166878,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -109,7 +107,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000464389856368422,
         "recorded_peak_usd": 0.000003978951170166878,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -119,7 +117,7 @@
       "title": "Fry Squid Bandit (FRYSQ)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023900219496993175,
+      "price": 0.0000023952453634905865,
       "reference_price": 0.000003976699181469597,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -129,7 +127,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000346250710443899,
         "recorded_peak_usd": 0.000003976699181469597,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -139,7 +137,7 @@
       "title": "Stuffed Crust Tycoon (CRUST)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023861295463690477,
+      "price": 0.0000023913444532789306,
       "reference_price": 0.00000397022270658225,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -149,7 +147,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000385836170027264,
         "recorded_peak_usd": 0.00000397022270658225,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -159,7 +157,7 @@
       "title": "Pocket Protector Pig (PIGPP)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002399376411410398,
+      "price": 0.0000024046202694592257,
       "reference_price": 0.000003992263841967472,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -169,7 +167,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.001927452452835413,
         "recorded_peak_usd": 0.000003992263841967472,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -179,7 +177,7 @@
       "title": "Hungry Hedge Hopper (HHOP)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023886438634849906,
+      "price": 0.000002393864265456833,
       "reference_price": 0.000003974406217456777,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -189,7 +187,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000226134339778818,
         "recorded_peak_usd": 0.000003974406217456777,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -199,7 +197,7 @@
       "title": "Market Dusk Bell (NIGHTY)",
       "seller": null,
       "currency": "USD",
-      "price": 0.00000238761908489776,
+      "price": 0.000002392837247207073,
       "reference_price": 0.000003972701113380415,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -209,7 +207,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000447743714929943,
         "recorded_peak_usd": 0.000003972701113380415,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -219,7 +217,7 @@
       "title": "Pickle Briefcase Toad (TOADY)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002536677653593442,
+      "price": 0.0000025422215847031334,
       "reference_price": 0.000004220716027301068,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -229,7 +227,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000570996055295434,
         "recorded_peak_usd": 0.000004220716027301068,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -239,7 +237,7 @@
       "title": "Speckled Sill Cat (SILL)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023873132083799528,
+      "price": 0.000002392530702193472,
       "reference_price": 0.000003972192172908907,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -249,7 +247,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000049001999766209,
         "recorded_peak_usd": 0.000003972192172908907,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -259,7 +257,7 @@
       "title": "Kettle Mascot (KETTLE)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002386223127599679,
+      "price": 0.0000023914382390321563,
       "reference_price": 0.0000039703784141075715,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -269,7 +267,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000230015347566432,
         "recorded_peak_usd": 0.0000039703784141075715,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -279,7 +277,7 @@
       "title": "Goat Lunch Bus (GLBUS)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023861899662605884,
+      "price": 0.0000023914050052186704,
       "reference_price": 0.00000397032323776493,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -289,7 +287,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000217627579023727,
         "recorded_peak_usd": 0.00000397032323776493,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -299,7 +297,7 @@
       "title": "Brisket Bandit Pig (BRISK)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023861130461498355,
+      "price": 0.0000023913279169983456,
       "reference_price": 0.0000039701952522702745,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -309,7 +307,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000199319525945978,
         "recorded_peak_usd": 0.0000039701952522702745,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -319,7 +317,7 @@
       "title": "Penguin Brick Mart (PBRK)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002388799336742,
+      "price": 0.000002394020078502,
       "reference_price": 0.000003974664905614,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -329,7 +327,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000164030505474236,
         "recorded_peak_usd": 0.000003974664905614,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -339,7 +337,7 @@
       "title": "Pickle Briefcase (PKLBR)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023973591968053444,
+      "price": 0.0000024025986462140804,
       "reference_price": 0.0000039889074478265005,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -349,7 +347,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000436868042122433,
         "recorded_peak_usd": 0.0000039889074478265005,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -359,7 +357,7 @@
       "title": "Hamster Hedge Fund (HAMST)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023887993367420013,
+      "price": 0.0000023940200785020013,
       "reference_price": 0.000003974664905614002,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -369,7 +367,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000106379999999998,
         "recorded_peak_usd": 0.000003974664905614002,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -379,7 +377,7 @@
       "title": "Clipboard Cat (CLIP)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023887993367420013,
+      "price": 0.0000023940200785020013,
       "reference_price": 0.000003974664905614002,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -389,7 +387,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000106379999999998,
         "recorded_peak_usd": 0.000003974664905614002,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -399,7 +397,7 @@
       "title": "Smug Pancake Cat (SMUGP)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023883218933947552,
+      "price": 0.000002393541591698161,
       "reference_price": 0.000003973870499282951,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -409,7 +407,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000473296376619664,
         "recorded_peak_usd": 0.000003973870499282951,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -419,7 +417,7 @@
       "title": "Sill Sentry Cat (SENT)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002387421579348417,
+      "price": 0.0000023926393100076316,
       "reference_price": 0.0000039723724887179905,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -429,7 +427,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.00003850726236165,
         "recorded_peak_usd": 0.0000039723724887179905,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -439,7 +437,7 @@
       "title": "Cat Pilot Dispatch (CPILOT)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002388712111111792,
+      "price": 0.0000023939326622394174,
       "reference_price": 0.0000039745197730170815,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -449,7 +447,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000088319999999998,
         "recorded_peak_usd": 0.0000039745197730170815,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -459,7 +457,7 @@
       "title": "Gravy Gremlin (GRVY)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002390176993113001,
+      "price": 0.000002395400745753001,
       "reference_price": 0.000003976957154421001,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -469,7 +467,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000407694320148927,
         "recorded_peak_usd": 0.000003976957154421001,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -479,7 +477,7 @@
       "title": "Cat Ferry Captain (CFRY)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002390176993113001,
+      "price": 0.000002395400745753001,
       "reference_price": 0.000003976957154421001,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -489,7 +487,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000395886448163327,
         "recorded_peak_usd": 0.000003976957154421001,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -499,7 +497,7 @@
       "title": "Pickle Courier (PKLC)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002386132198152742,
+      "price": 0.0000023913471108581213,
       "reference_price": 0.000003970227118820409,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -509,7 +507,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000175372761514754,
         "recorded_peak_usd": 0.000003970227118820409,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -519,7 +517,7 @@
       "title": "Dreamy Bat Stripes (BATSTR)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000023874200935360793,
+      "price": 0.0000023926378209480375,
       "reference_price": 0.00000397237001651111,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -529,7 +527,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.000107658699999997,
         "recorded_peak_usd": 0.00000397237001651111,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -539,7 +537,7 @@
       "title": "Lantern Oracle (LANTR)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002388079916396137,
+      "price": 0.000002393299085856704,
       "reference_price": 0.0000039734678796616295,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -549,7 +547,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.003982909690750126,
         "recorded_peak_usd": 0.0000039734678796616295,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -559,7 +557,7 @@
       "title": "Terminal Signal (TSIG)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000024489907947258895,
+      "price": 0.0000024543430854416594,
       "reference_price": 0.000004074816003274885,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -569,7 +567,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.010161022887449992,
         "recorded_peak_usd": 0.000004074816003274885,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -579,7 +577,7 @@
       "title": "Waking Lattice (WLAT)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000024701250040141094,
+      "price": 0.000002475523483728385,
       "reference_price": 0.000004109980698221743,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -589,7 +587,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.028375597447592528,
         "recorded_peak_usd": 0.000004109980698221743,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -599,7 +597,7 @@
       "title": "Wake Sigil (WKSIG)",
       "seller": null,
       "currency": "USD",
-      "price": 0.000002463079837483369,
+      "price": 0.000002468462919924819,
       "reference_price": 0.000004098258417604346,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -609,7 +607,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.1488657344380089,
         "recorded_peak_usd": 0.000004098258417604346,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     },
     {
@@ -619,7 +617,7 @@
       "title": "Quiet Sigil Wakes (SIGIL)",
       "seller": null,
       "currency": "USD",
-      "price": 0.0000024256499429804917,
+      "price": 0.000002430951222061443,
       "reference_price": 0.000004035979729807855,
       "discount_pct": 40,
       "signal": "below_peak",
@@ -629,7 +627,7 @@
         "volume24h_usd": 0,
         "fees_eth": 0.5290533284878222,
         "recorded_peak_usd": 0.000004035979729807855,
-        "prior_runs": 2678
+        "prior_runs": 2679
       }
     }
   ]
